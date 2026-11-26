@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flow4rt"
+version = "0.1.0"
+description = "Flow4RT: feed-forward 4D reconstruction and world-space 3D tracking"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2",
+    "numpy",
+    "einops",
+    "safetensors",
+    "huggingface_hub",  # the hf command that downloads the weights
+    "opencv-python",
+    "pillow",
+]
+
+[project.optional-dependencies]
+benchmarks = ["scipy", "tqdm", "matplotlib", "evo==1.37.1"]  # evo 1.38 changed ape(), which MonST3R's vo_eval calls
+app = ["gradio>=6"]
+
+[tool.setuptools.packages.find]
+include = ["flow4rt*"]

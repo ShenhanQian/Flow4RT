@@ -1,0 +1,36 @@
+name: Sync Hugging Face Space
+
+# Mirrors the demo files on main to https://huggingface.co/spaces/Shenhan/Flow4RT.
+# Requires the repository secret HF_TOKEN (a Hugging Face token with write access to the Space).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: sync-space
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'ShenhanQian/Flow4RT'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Clone the Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          GIT_LFS_SKIP_SMUDGE: "1"
+        run: |
+          git lfs install
+          git clone "https://user:${HF_TOKEN}@huggingface.co/spaces/Shenhan/Flow4RT" space
+
+      - name: Sync files
+        run: |
+          git -C space config user.name "github-actions[bot]"
+          git -C space config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash .github/sync-space.sh space
+
+      - name: Push to the Space
+        run: git -C space push origin HEAD:main

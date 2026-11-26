@@ -1,0 +1,4 @@
+# Official repositories used by the benchmarks, pinned to the commits we evaluated with.
+# name        url                                                commit
+St4RTrack     https://github.com/HavenFeng/St4RTrack.git         0f9a3f44a7ebac76600cd31ec9eea5228ad7db91
+MonST3R       https://github.com/Junyi42/monst3r.git             574cc77ad278bad582f470e5382624e01f8769a7

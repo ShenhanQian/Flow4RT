@@ -1,0 +1,100 @@
+Flow4RT
+Copyright (c) 2026 the Flow4RT authors
+
+This project contains subcomponents with separate copyright notices and license terms.
+Your use of the source code for these subcomponents is subject to the terms and conditions
+of the following licenses. Each derived file names its source(s) in its header.
+
+====
+
+naver/dust3r
+https://github.com/naver/dust3r
+Copyright (C) 2024-present Naver Corporation
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+Used in: flow4rt/inference.py (frame loading/resizing), flow4rt/model/geometry.py
+
+====
+
+Luo-Yihang/4RC
+https://github.com/Luo-Yihang/4RC
+Used in: flow4rt/model/ (backbone, motion tracker, layers, DPT head)
+
+S-Lab License 1.0
+Copyright 2026 S-Lab
+
+Redistribution and use for non-commercial purpose in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of
+   conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of
+   conditions and the following disclaimer in the documentation and/or other materials
+   provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors may be used to
+   endorse or promote products derived from this software without specific prior written
+   permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER
+IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT
+OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+In the event that redistribution and/or use for commercial purpose in source or binary forms,
+with or without modification is required, please contact the contributor(s) of the work.
+
+====
+
+ByteDance-Seed/Depth-Anything-3
+https://github.com/ByteDance-Seed/Depth-Anything-3
+Copyright (c) 2025 ByteDance Ltd. and/or its affiliates
+Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+Used in: flow4rt/model/backbone.py, flow4rt/model/layers.py, flow4rt/model/dpt_head.py
+
+====
+
+facebookresearch/dinov2
+https://github.com/facebookresearch/dinov2
+Copyright (c) Meta Platforms, Inc. and affiliates.
+Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+Used in: flow4rt/model/backbone.py, flow4rt/model/layers.py
+
+====
+
+facebookresearch/vggt
+https://github.com/facebookresearch/vggt
+Copyright (c) Meta Platforms, Inc. and affiliates.
+Licensed under the license found in the LICENSE file of that repository.
+Used in: flow4rt/model/dpt_head.py (via 4RC)
+
+====
+
+microsoft/MoGe
+https://github.com/microsoft/moge
+MIT License
+Used in: flow4rt/model/dpt_head.py (create_uv_grid)
+
+====
+
+Junyi42/monst3r
+https://github.com/Junyi42/monst3r
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+Used in: benchmarks/video_depth_pose/ (ground-truth depth readers and evaluation settings of
+depth_metric.ipynb, TUM pose conversion of cloud_opt/base_opt.py)
+
+====
+
+mrdoob/three.js (r147)
+https://github.com/mrdoob/three.js
+Copyright 2010-2022 Three.js Authors
+MIT License
+Used in: viewer/vendor/ (three.min.js and the examples OrbitControls, LineSegmentsGeometry,
+LineMaterial, LineSegments2), inlined into the HTML files written by visualize.py
+
+====
+
+Not redistributed: the benchmarks import code from official repositories that are cloned by
+third_party/clone.sh (St4RTrack, https://github.com/HavenFeng/St4RTrack; MonST3R) and remain under
+their own licenses.
