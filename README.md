@@ -174,9 +174,13 @@ licenses of the works it builds on. Third-party components keep their original l
 ## Citation
 
 ```bibtex
-@article{qian2026flow4rt,
-  title   = {Flow4RT: Seeing Motion through Geometry},
-  author  = {Qian, Shenhan and Wu, Shangzhe and Cremers, Daniel},
-  year    = {2026},
+@misc{qian2026flow4rt,
+      title={Flow4RT: Seeing Motion through Geometry}, 
+      author={Shenhan Qian and Shangzhe Wu and Daniel Cremers},
+      year={2026},
+      eprint={2611.40995},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.40995}, 
 }
 ```
